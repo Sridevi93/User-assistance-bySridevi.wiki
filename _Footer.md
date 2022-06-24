@@ -1,1 +1,1 @@
-![Logo](https://www.nabdsys.com/blogs/wp-content/uploads/2015/11/iStock_000034862400Large-2.jpg)
+![Logo](https://www.fultonschools.org/cms/lib/GA50000114/Centricity/Domain/32/help_and_support.png)
