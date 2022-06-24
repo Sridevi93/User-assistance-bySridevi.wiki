@@ -1,1 +1,1 @@
-![Logo](https://www.fultonschools.org/cms/lib/GA50000114/Centricity/Domain/32/help_and_support.png)
+![Logo](https://th.bing.com/th/id/OIP.5jhXGdA_2ZYIXTLo3gqBIwEBDy?pid=ImgDet&rs=1)
