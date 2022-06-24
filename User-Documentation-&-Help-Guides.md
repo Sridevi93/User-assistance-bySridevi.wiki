@@ -1,7 +1,3 @@
-Welcome to the User-assistance-bySridevi wiki!  
-
-***
-
 # What is User Documentation?
 User documentation is the content that you provide the end user in order for them to be more successful with your product or service. Also known as user guides, instruction manuals, or [user manuals](https://document360.com/blog/creating-a-user-manual/), user documentation is there to hold your customer’s hand as they learn about your product.  
 
